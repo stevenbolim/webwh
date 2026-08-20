@@ -1,0 +1,7 @@
+- [x] Hapus QR scanner dari `app/Views/materials/view.php`
+- [x] Tambah QR scanner + auto-fill ke `app/Views/inwh/create.php`
+- [x] Tambah QR scanner + preview + auto-fill (hidden) ke `app/Views/distribution/create.php`
+- [x] Tambah QR scanner + auto-fill ke `app/Views/materials/create.php`
+- [x] Tambah QR scanner + auto-fill ke `app/Views/materials/edit.php`
+- [x] Tambah QR scanner + auto-fill ke `app/Views/inwh/edit.php`
+- [ ] (Opsional) Tambah QR scanner + auto-fill ke `app/Views/distribution/edit.php`
